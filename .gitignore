@@ -1,0 +1,14 @@
+# Build artifacts & compiled APKs
+build/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Signing keys (never commit!)
+*.keystore
+*.jks
+
+# OS / editor files
+.DS_Store
+*.log
